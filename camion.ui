@@ -320,7 +320,7 @@
              </property>
              <layout class="QHBoxLayout" name="buttonsLayout">
               <item>
-               <widget class="QPushButton" name="btnEnregistrer">
+               <widget class="QPushButton" name="enregistrerc">
                 <property name="styleSheet">
                  <string notr="true">QPushButton { background-color: #10b981; color: white; padding: 12px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; border: none; } QPushButton:hover { background-color: #059669; }</string>
                 </property>
@@ -330,7 +330,7 @@
                </widget>
               </item>
               <item>
-               <widget class="QPushButton" name="btnAnnuler">
+               <widget class="QPushButton" name="annulerc">
                 <property name="styleSheet">
                  <string notr="true">QPushButton { background-color: #f1f5f9; color: #64748b; padding: 12px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; border: 1px solid #e5e7eb; } QPushButton:hover { background-color: #e5e7eb; }</string>
                 </property>
@@ -480,7 +480,7 @@
              <item>
               <layout class="QHBoxLayout" name="part1_layout">
                <item>
-                <widget class="QPushButton" name="btnModifier">
+                <widget class="QPushButton" name="modifierc">
                  <property name="styleSheet">
                   <string notr="true">QPushButton { padding: 10px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; border: none; min-width: 100px; background-color: #3b82f6; color: white; } QPushButton:hover { opacity: 0.9; }</string>
                  </property>
@@ -490,7 +490,7 @@
                 </widget>
                </item>
                <item>
-                <widget class="QPushButton" name="btnSupprimer">
+                <widget class="QPushButton" name="supprimerc">
                  <property name="styleSheet">
                   <string notr="true">QPushButton { padding: 10px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; border: none; min-width: 100px; background-color: #ef4444; color: white; } QPushButton:hover { opacity: 0.9; }</string>
                  </property>
@@ -500,7 +500,7 @@
                 </widget>
                </item>
                <item>
-                <widget class="QPushButton" name="btnPDF">
+                <widget class="QPushButton" name="pdfc">
                  <property name="styleSheet">
                   <string notr="true">QPushButton { padding: 10px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; border: none; min-width: 100px; background-color: #8b5cf6; color: white; } QPushButton:hover { opacity: 0.9; }</string>
                  </property>
@@ -514,7 +514,7 @@
              <item>
               <layout class="QHBoxLayout" name="part2_layout">
                <item>
-                <widget class="QPushButton" name="btnperformance">
+                <widget class="QPushButton" name="statistiquesc">
                  <property name="styleSheet">
                   <string notr="true">QPushButton { padding: 10px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; border: none; min-width: 100px; background-color: #3b82f6; color: white; } QPushButton:hover { opacity: 0.9; }</string>
                  </property>
@@ -524,7 +524,7 @@
                 </widget>
                </item>
                <item>
-                <widget class="QPushButton" name="btnDanger">
+                <widget class="QPushButton" name="mapc">
                  <property name="styleSheet">
                   <string notr="true">QPushButton { padding: 10px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; border: none; min-width: 100px; background-color: #ef4444; color: white; } QPushButton:hover { opacity: 0.9; }</string>
                  </property>
@@ -534,7 +534,7 @@
                 </widget>
                </item>
                <item>
-                <widget class="QPushButton" name="btnTri">
+                <widget class="QPushButton" name="tric">
                  <property name="styleSheet">
                   <string notr="true">QPushButton { padding: 10px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; border: none; min-width: 100px; background-color: #8b5cf6; color: white; } QPushButton:hover { opacity: 0.9; }</string>
                  </property>
