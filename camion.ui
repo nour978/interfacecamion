@@ -86,12 +86,12 @@
         </widget>
        </item>
        <item>
-        <widget class="QPushButton" name="btnFournisseurs">
+        <widget class="QPushButton" name="btnChauffeurs">
          <property name="styleSheet">
-          <string notr="true">QPushButton { color: #e5e7eb; background: transparent; text-align: left; padding: 12px 16px; border-radius: 8px; font-size: 15px; } QPushButton:hover { background-color: #2563eb; color: white; }</string>
+          <string notr="true">QPushButton { color: white; background-color: #3b82f6; text-align: left; padding: 12px 16px; border-radius: 8px; font-size: 15px; font-weight: bold; }</string>
          </property>
          <property name="text">
-          <string>🏢 Fournisseurs</string>
+          <string>👤 Employés</string>
          </property>
         </widget>
        </item>
@@ -106,22 +106,12 @@
         </widget>
        </item>
        <item>
-        <widget class="QPushButton" name="btnPoubelles">
+        <widget class="QPushButton" name="btnFournisseurs">
          <property name="styleSheet">
           <string notr="true">QPushButton { color: #e5e7eb; background: transparent; text-align: left; padding: 12px 16px; border-radius: 8px; font-size: 15px; } QPushButton:hover { background-color: #2563eb; color: white; }</string>
          </property>
          <property name="text">
-          <string>🗑 Poubelles</string>
-         </property>
-        </widget>
-       </item>
-       <item>
-        <widget class="QPushButton" name="btnChauffeurs">
-         <property name="styleSheet">
-          <string notr="true">QPushButton { color: white; background-color: #3b82f6; text-align: left; padding: 12px 16px; border-radius: 8px; font-size: 15px; font-weight: bold; }</string>
-         </property>
-         <property name="text">
-          <string>👤 Chauffeurs</string>
+          <string>🏢 Fournisseurs</string>
          </property>
         </widget>
        </item>
@@ -136,12 +126,22 @@
         </widget>
        </item>
        <item>
+        <widget class="QPushButton" name="btnPoubelles">
+         <property name="styleSheet">
+          <string notr="true">QPushButton { color: #e5e7eb; background: transparent; text-align: left; padding: 12px 16px; border-radius: 8px; font-size: 15px; } QPushButton:hover { background-color: #2563eb; color: white; }</string>
+         </property>
+         <property name="text">
+          <string>🗑 Poubelles</string>
+         </property>
+        </widget>
+       </item>
+       <item>
         <widget class="QPushButton" name="btnPointsRecyclage">
          <property name="styleSheet">
           <string notr="true">QPushButton { color: #e5e7eb; background: transparent; text-align: left; padding: 12px 16px; border-radius: 8px; font-size: 15px; } QPushButton:hover { background-color: #2563eb; color: white; }</string>
          </property>
          <property name="text">
-          <string>📍 Points Recyclage</string>
+          <string>📍 Points de collectes</string>
          </property>
         </widget>
        </item>
