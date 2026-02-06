@@ -559,7 +559,7 @@
               </spacer>
              </item>
              <item>
-              <widget class="QLineEdit" name="searchChauffeurs">
+              <widget class="QLineEdit" name="searchc">
                <property name="minimumSize">
                 <size>
                  <width>334</width>
@@ -570,7 +570,7 @@
                 <string notr="true">QLineEdit { padding: 12px 15px; border: 2px solid #e5e7eb; border-radius: 8px; font-size: 14px; color: #000000; background: white; } QLineEdit:focus { border: 2px solid #10b981; }</string>
                </property>
                <property name="placeholderText">
-                <string> Rechercher un chauffeur...</string>
+                <string> Rechercher un camion...</string>
                </property>
               </widget>
              </item>
